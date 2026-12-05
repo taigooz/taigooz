@@ -1,5 +1,4 @@
-## devibe your code
-
+github neovim git repo remote vi nano terminal cli tui productivity buzzword buzzword buzzword
 <!--
 **taigooz/taigooz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
